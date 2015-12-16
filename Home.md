@@ -23,3 +23,5 @@ Limbajul folosit pentru proiect: C
 <https://processing.org/tutorials/transform2d/>
 
 <http://natureofcode.com/book/chapter-8-fractals/>
+
+<https://en.wikipedia.org/wiki/L-system/>
