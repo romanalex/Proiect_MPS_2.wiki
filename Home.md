@@ -18,3 +18,6 @@ Se doreste punearea in aplicare a talentului nostru artistic. Cum nu suntem arti
 
 Limbajul folosit pentru proiect: C
 
+<https://processing.org/tutorials/transform2d/>
+
+<http://natureofcode.com/book/chapter-8-fractals/>
