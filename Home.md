@@ -16,7 +16,7 @@ Se doreste punearea in aplicare a talentului nostru artistic. Cum nu suntem arti
 ****
 
 
-Limbajul folosit pentru proiect: C
+Limbajul folosit pentru proiect: Java
 
 **Resurse:**
 
@@ -25,3 +25,5 @@ Limbajul folosit pentru proiect: C
 <http://natureofcode.com/book/chapter-8-fractals/>
 
 <https://en.wikipedia.org/wiki/L-system/>
+
+<http://www.java-online.ch/lego/legoEnglish/turtleGrafik.php?inhalt_links=turtle/nav_turtleTu.inc.php&inhalt_mitte=turtle/turtle.inc.php/>
