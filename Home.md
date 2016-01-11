@@ -2,7 +2,7 @@
 
 ##Descriere
 
-Se doreste punearea in aplicare a talentului nostru artistic. Cum nu suntem artisti ci programatori o sa punem calculatorul sa deseneze pentru noi. Pe baza unui input(seed) de 1k trebuie sa generam o opera artistica. Abordarea noastra se bazeaza pe fractali (LSystems).
+Se doreste punearea in aplicare a talentului nostru artistic. Cum nu suntem artisti ci programatori o sa punem calculatorul sa deseneze pentru noi. Pe baza unui input(seed) de 1k trebuie sa generam o opera artistica. Abordarea noastra se bazeaza pe fractali si LSystems.
 
 **Structura echipei:**
 
